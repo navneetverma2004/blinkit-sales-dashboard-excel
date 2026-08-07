@@ -29,7 +29,7 @@ The dashboard answers important business questions such as:
 
 > Dashboard Screenshot
 
-![Dashboard](dashboard.png)
+![Dashboard](image.png)
 
 ---
 
